@@ -1,0 +1,9 @@
+org\example\plug\plug\Plug.class
+org\example\plug\plug\commands\Spawn.class
+org\example\plug\plug\listeners\ScoreboardListener.class
+org\example\plug\plug\managers\PlayerScoreboardManager.class
+org\example\plug\plug\commands\ExpScoreboardCommand.class
+org\example\plug\plug\entities\CustomZombie.class
+org\example\plug\plug\listeners\ZombieListener.class
+org\example\plug\plug\commands\SpawnCustomZombieCommand.class
+org\example\plug\plug\commands\StatsCommand.class

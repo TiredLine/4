@@ -1,0 +1,77 @@
+# === НАСТРОЙКИ КАСТОМНЫХ МОБОВ ===
+
+# Обычный кастомный зомби
+custom-zombie:
+  name: "&4⚔ &cЯростный Зомби &4⚔"
+  health: 20.0
+  damage: 8.0
+  speed: 0.25
+  armor: 6.0
+  experience: 50
+  drops:
+    - "IRON_SWORD:0.1"      # 10% шанс выпадения
+    - "IRON_HELMET:0.05"    # 5% шанс
+    - "GOLD_NUGGET:3:0.3"   # 3 золотых самородка, 30% шанс
+
+  effects:
+    - "SPEED:1:999999"      # Скорость II навсегда
+    - "REGENERATION:0:999999" # Регенерация I
+    - "FIRE_RESISTANCE:0:999999" # Огнестойкость
+
+  equipment:
+    hand: "IRON_SWORD"
+    helmet: "IRON_HELMET"
+    chestplate: "IRON_CHESTPLATE"
+    leggings: "IRON_LEGGINGS"
+    boots: "IRON_BOOTS"
+
+# Зомби-босс
+zombie-boss:
+  name: "&4☠ &cКОРОЛЬ ЗОМБИ &4☠"
+  health: 100.0
+  damage: 12.0
+  speed: 0.3
+  armor: 10.0
+  experience: 200
+  drops:
+    - "DIAMOND_SWORD:0.2"
+    - "DIAMOND:1:0.15"
+    - "GOLD_INGOT:5:0.4"
+
+  effects:
+    - "SPEED:2:999999"
+    - "REGENERATION:1:999999"
+    - "DAMAGE_RESISTANCE:1:999999"
+    - "INCREASE_DAMAGE:1:999999"
+
+  equipment:
+    hand: "DIAMOND_SWORD"
+    helmet: "DIAMOND_HELMET"
+    chestplate: "DIAMOND_CHESTPLATE"
+    leggings: "DIAMOND_LEGGINGS"
+    boots: "DIAMOND_BOOTS"
+
+# === НАСТРОЙКИ КОМАНД ===
+spawn:
+  x: 100.5
+  y: 64.0
+  z: 100.5
+  world: "world"
+scoreboard:
+  title: "&6⚔ &eСтатистика &6⚔"
+  update-interval: 20  # Как часто обновлять (в тиках, 20 = 1 секунда)
+  show-on-join: true   # Показывать при входе
+
+  # Настройки отображения
+  lines:
+    - "&7────────────"
+    - "&fИгрок:"
+    - "&a➥ %player%"
+    - ""
+    - "&fОпыт:"
+    - "&b➥ %exp% XP"
+    - "&fУровень:"
+    - "&d➥ %level%"
+    - "&fПрогресс:"
+    - "&a➥ %progress%%"
+    - "&7────────────"

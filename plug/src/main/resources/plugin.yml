@@ -1,0 +1,17 @@
+name: plug
+version: '${project.version}'
+main: org.example.plug.plug.Plug
+commands:
+  spawn:
+  spawnzombie:
+    description: Создаёт кастомного зомби
+    usage: /<command> [normal|boss]
+    aliases: [ szombie, spawnz ]
+  expscore:
+    description: Управление scoreboard'ом с опытом
+    usage: /<command> [show|hide|add|set|check|update]
+    aliases: [expboard, scoreboard, sb]
+
+  stats:
+    description: Показывает вашу статистику
+    usage: /<command>
